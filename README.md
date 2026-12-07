@@ -10,9 +10,13 @@
 # 💎 MyJewelry : Application E-Commerce Full Stack
 
 **Université Abdelmalek Essaâdi** | **Faculté Polydisciplinaire - Larache**  
+
 **Projet :** Application Web E-Commerce
-**Filière :** Informatique Appliquée et Méthodes DevOps 
-**Professeur :** M. KOUISSI Mohamed  
+
+**Filière :** Informatique Appliquée et Méthodes DevOps
+
+**Professeur :** M. KOUISSI Mohamed
+
 **Année Universitaire :** 2025/2026
 
 ---
